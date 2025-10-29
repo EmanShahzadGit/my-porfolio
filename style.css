@@ -1,0 +1,180 @@
+/* ===== General Styling ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #222;
+}
+
+section {
+    padding: 50px 10%;
+}
+
+/* ===== Navigation Bar ===== */
+header {
+    background-color: #000;
+    color: white;
+    padding: 15px 10%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00bcd4;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #00bcd4;
+}
+
+/* ===== Home Section ===== */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000;
+    color: white;
+    padding: 80px 10%;
+    flex-wrap: wrap;
+}
+
+.home .intro {
+    flex: 1;
+}
+
+.home h2 span {
+    color: #00bcd4;
+}
+
+.profile-img {
+    width: 262px;
+    height: 280px;
+    border-radius: 50%;
+    border: 3px solid #00bcd4;
+}
+
+/* ===== About Section ===== */
+.about p {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+table, th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: center;
+}
+
+ul {
+    list-style-type: circle;
+    text-align: left;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+/* ===== Projects Section ===== */
+.project-gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 280px;
+    text-align: center;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    transform: translateY(-5px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 50%;
+    border-radius: 10px;
+}
+
+/* ===== Contact Section ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #00bcd4;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0097a7;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+footer a {
+    color: #00bcd4;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
